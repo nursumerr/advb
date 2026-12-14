@@ -1,0 +1,482 @@
+/* =====================================================
+   ADVB Cosmetics - Ortak stil dosyası (3 sayfa da kullanır)
+   Masaüstü tasarım genişliği : 1920 px
+   Ana içerik alanı           : 1200 px (yatayda ortalı, sağ/sol 360 px boşluk)
+   ===================================================== */
+
+/* ---------- 1. FONTLAR ----------
+   Gönderilen font dosyası: Bauhaus Md BT Bold
+   EKSİK (klasöre eklenmedi): Hubballi ve M PLUS 1p (Regular, Medium, Bold)
+   Bu dosyaları fonts/ klasörüne aşağıdaki adlarla koyarsan otomatik çalışır.
+   Dosya yoksa tarayıcı yedek font (sans-serif) gösterir. */
+@font-face {
+  font-family: "Bauhaus Md BT";
+  src: url("../fonts/BauhausMdBT-Bold.ttf") format("truetype");
+  font-weight: 700;
+}
+@font-face {
+  font-family: "M PLUS 1p";
+  src: url("../fonts/MPLUS1p-Regular.ttf") format("truetype");
+  font-weight: 400;
+}
+@font-face {
+  font-family: "M PLUS 1p";
+  src: url("../fonts/MPLUS1p-Medium.ttf") format("truetype");
+  font-weight: 500;
+}
+@font-face {
+  font-family: "M PLUS 1p";
+  src: url("../fonts/MPLUS1p-Bold.ttf") format("truetype");
+  font-weight: 700;
+}
+@font-face {
+  font-family: "Hubballi";
+  src: url("../fonts/Hubballi-Regular.ttf") format("truetype");
+  font-weight: 400;
+}
+
+/* ---------- 2. RENKLER ve GENEL AYARLAR ---------- */
+:root {
+  --mor: #5000a1;        /* ana mor */
+  --koyu-mor: #230b34;   /* başlık / koyu buton rengi */
+  --acik-mor: #c7ade0;   /* footer kutusu */
+  --siyah: #000000;
+  --beyaz: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "M PLUS 1p", sans-serif;
+  color: var(--siyah);
+  background: var(--beyaz);
+}
+
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; }
+img { display: block; }
+
+/* Ana içerik alanı: 1200 px, ortalı (1920 ekranda sağ/sol 360 px) */
+.container {
+  width: 1200px;
+  margin: 0 auto;
+}
+
+/* ---------- 3. ÜST MENÜ (tam genişlik siyah şerit) ---------- */
+.header {
+  width: 100%;
+  background: var(--siyah);
+  color: var(--beyaz);
+}
+.header .container {
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.header-left {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+.header-logo { display: flex; align-items: center; gap: 10px; }
+.header-logo img { width: 84px; height: auto; }
+.header-logo span {
+  font-family: "Hubballi", sans-serif;
+  font-size: 15px;
+  letter-spacing: 1px;
+}
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 38px;
+  margin-left: 38px;
+  height: 100%;
+}
+.menu a {
+  font-family: "Hubballi", sans-serif;
+  font-size: 15px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+/* Ürünler sayfasındaki seçili menü: beyaz kutu */
+.menu a.menu-aktif {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  padding: 0 30px;
+  background: var(--beyaz);
+  color: var(--siyah);
+  font-size: 22px;
+}
+.header-right { display: flex; gap: 20px; }
+
+/* Küçük hap (pill) butonlar */
+.pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 30px;
+  padding: 0 14px;
+  border-radius: 15px;
+  font-family: "Hubballi", sans-serif;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+.pill img { width: 18px; height: 18px; }
+.pill-beyaz  { background: var(--beyaz); color: var(--siyah); }
+.pill-mor    { background: var(--mor); color: var(--beyaz); }
+.pill-cizgili { border: 1px solid var(--beyaz); color: var(--beyaz); }
+
+/* ---------- 4. ALT ŞERİT (tam genişlik siyah) ---------- */
+.bottom-bar {
+  width: 100%;
+  background: var(--siyah);
+  color: var(--beyaz);
+}
+.bottom-bar .container {
+  height: 72px;
+  padding: 0 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.bottom-bar-left { display: flex; align-items: center; gap: 10px; }
+.bottom-bar-left img { width: 86px; height: auto; }
+.bottom-bar-left span {
+  font-family: "Hubballi", sans-serif;
+  font-size: 15px;
+  letter-spacing: 1px;
+}
+.bottom-bar-left .hak { font-size: 14px; letter-spacing: 0; margin-left: 28px; }
+
+/* =====================================================
+   ANA SAYFA (index.html)
+   ===================================================== */
+
+/* ---------- Hero (karşılama) alanı ---------- */
+.hero {
+  position: relative;
+  height: 600px;
+}
+.hero-logo {
+  position: absolute;
+  left: 18px;
+  top: 66px;
+  width: 450px;
+}
+.hero-baslik {
+  position: absolute;
+  left: 20px;
+  top: 252px;
+  font-size: 52px;
+  font-weight: 400;
+  line-height: 74px;
+}
+.buton-mor {
+  position: absolute;
+  left: 20px;
+  top: 526px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 182px;
+  height: 40px;
+  border-radius: 20px;
+  background: var(--mor);
+  color: var(--beyaz);
+  font-size: 17px;
+}
+.buton-mor img { width: 28px; height: auto; }
+/* Hero fotoğrafları: kırpılarak yerleştirilir (esnetilmez) */
+.hero-palet {
+  position: absolute;
+  left: 468px;
+  top: 86px;
+  width: 470px;
+  height: 460px;
+  object-fit: cover;
+}
+.hero-pigment {
+  position: absolute;
+  left: 960px;
+  top: 100px;
+  width: 240px;
+  height: 420px;
+  object-fit: cover;
+}
+
+/* ---------- Mor bilgi bandı ---------- */
+.bilgi-bandi {
+  height: 236px;
+  background: var(--mor);
+  color: var(--beyaz);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 24px;
+}
+.bilgi-kutu { width: 296px; text-align: center; }
+.bilgi-kutu h3 { font-size: 26px; font-weight: 700; margin-bottom: 26px; }
+.bilgi-kutu p  { font-size: 16px; line-height: 26px; }
+
+/* ---------- Galeri alanı ---------- */
+.galeri {
+  margin-top: 200px;
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  height: 442px;
+}
+.galeri-foto {
+  width: 356px;
+  height: 442px;
+  object-fit: cover;
+}
+.galeri-orta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 30px;
+}
+.galeri-orta .galeri-logo { width: 308px; height: auto; }
+.galeri-yazi {
+  font-family: "Bauhaus Md BT", sans-serif;
+  font-size: 56px;
+  color: var(--mor);
+  margin-top: 4px;
+}
+.galeri-buton {
+  margin-top: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  width: 326px;
+  height: 94px;
+  border-radius: 12px;
+  background: var(--koyu-mor);
+  color: var(--beyaz);
+  font-family: "Bauhaus Md BT", sans-serif;
+  font-size: 30px;
+}
+.galeri-buton img { width: 60px; height: 60px; }
+
+/* ---------- "By Şeyda Erdoğan" alanı ---------- */
+.seyda {
+  margin-top: 156px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.seyda-yazi {
+  font-family: "Bauhaus Md BT", sans-serif;
+  font-size: 58px;
+  color: var(--mor);
+  padding-left: 8px;
+}
+.seyda-foto {
+  width: 420px;
+  height: 420px;
+  margin-right: 12px;
+  object-fit: cover;
+}
+
+/* ---------- Açık mor footer kutusu ---------- */
+.footer-kutu {
+  position: relative;
+  margin-top: 116px;
+  height: 588px;
+  background: var(--acik-mor);
+}
+.footer-kolon {
+  position: absolute;
+  top: 56px;
+}
+.footer-kolon h4 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+.footer-kolon li {
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 35px;
+  text-transform: uppercase;
+}
+.kolon-1 { left: 82px; }
+.kolon-2 { left: 468px; }
+.kolon-3 { left: 862px; }
+
+.footer-pill {
+  position: absolute;
+  bottom: 56px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  height: 28px;
+  padding: 0 12px;
+  border-radius: 14px;
+  background: var(--koyu-mor);
+  color: var(--beyaz);
+  font-family: "Hubballi", sans-serif;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+}
+.footer-pill img { width: 22px; height: 22px; }
+.pill-instagram { left: 82px; }
+.pill-adres     { left: 490px; }
+.pill-whatsapp  { left: 856px; }
+
+/* Alt şeritteki "Sonsuz Kalp" butonu */
+.sonsuz-kalp {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 28px;
+  padding: 0 14px;
+  border: 1px solid var(--beyaz);
+  border-radius: 14px;
+  font-family: "Hubballi", sans-serif;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+}
+.sonsuz-kalp img { width: 22px; height: 22px; }
+
+/* =====================================================
+   ÜRÜNLER SAYFASI (urunler.html)
+   ===================================================== */
+.sayfa-baslik {
+  padding-top: 56px;
+  padding-left: 42px;
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 60px;
+  color: var(--koyu-mor);
+}
+.urun-listesi {
+  margin-top: 38px;
+  padding-bottom: 30px;
+  display: grid;
+  grid-template-columns: 386px 386px;
+  justify-content: space-between;
+  padding-left: 128px;
+  padding-right: 22px;
+}
+.urun-kart { margin-bottom: 102px; }
+.urun-kart img {
+  width: 386px;
+  height: 540px;
+  object-fit: cover;
+}
+.urun-ad {
+  margin-top: 66px;
+  padding-left: 24px;
+  font-size: 26px;
+  line-height: 40px;
+}
+.urun-fiyat-satir {
+  margin-top: 14px;
+  padding-left: 24px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.fiyat {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 56px;
+}
+.sepet-ikon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 28px;
+  border: 2px solid var(--mor);
+  border-radius: 14px;
+}
+.sepet-ikon img { width: 20px; height: auto; }
+
+/* =====================================================
+   ÜRÜN DETAY SAYFASI (urun.html)
+   ===================================================== */
+.detay-galeri {
+  padding-top: 196px;
+  display: flex;
+  justify-content: space-between;
+  height: 1034px;
+}
+.detay-sol, .detay-sag {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 246px;
+  padding-top: 54px;
+}
+.detay-sag { width: 252px; }
+.detay-sol img { width: 246px; object-fit: cover; }
+.detay-sag img { width: 252px; object-fit: cover; }
+.foto-renkler { height: 324px; }
+.foto-kapali  { height: 344px; }
+.foto-model   { height: 380px; }
+.foto-yakin   { height: 318px; }
+.foto-buyuk {
+  width: 598px;
+  height: 838px;
+  object-fit: cover;
+}
+.detay-ad {
+  margin-top: 67px;
+  padding-left: 12px;
+  font-size: 70px;
+  font-weight: 400;
+  line-height: 106px;
+}
+.detay-fiyat {
+  margin-top: 63px;
+  padding-left: 12px;
+  font-size: 66px;
+  font-weight: 700;
+  line-height: 100px;
+}
+.detay-sepet {
+  margin-top: 32px;
+  margin-left: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 488px;
+  height: 182px;
+  border: 2px solid var(--mor);
+  border-radius: 16px;
+  font-size: 92px;
+  font-weight: 400;
+  letter-spacing: 6px;
+  color: var(--koyu-mor);
+}
+.detay-baslik {
+  margin-top: 90px;
+  padding-left: 4px;
+  font-size: 66px;
+  font-weight: 400;
+  line-height: 100px;
+}
+.takipci {
+  margin-top: 50px;
+  padding-bottom: 82px;
+  display: flex;
+  justify-content: space-between;
+}
+.takipci img {
+  width: 558px;
+  height: 744px;
+  object-fit: cover;
+}
