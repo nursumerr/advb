@@ -1,2 +1,0 @@
-# advb
-Web Tasarımı Ödevi
